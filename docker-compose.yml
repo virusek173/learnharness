@@ -19,3 +19,5 @@ services:
       - ./chatgpt-credentials.json:/app/chatgpt-credentials.json
       - ${HOME}/.claude:/home/node/.claude
       - ${HOME}/.claude.json:/home/node/.claude.json
+      # Course materials, read-only, so sessions can attach lessons by path.
+      - ${HOME}/projects/AiTechLeaders/materials:/materials/ai-tech-leaders:ro
